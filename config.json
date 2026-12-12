@@ -3,7 +3,7 @@
 
   "kr": {
     "markets": ["KOSPI", "KOSDAQ"],
-    "top_n_by_amount": 500,
+    "top_n_by_amount": 200,
     "exclude_spac": true
   },
 
